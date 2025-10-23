@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoboterProyekt", "RoboterProyekt\RoboterProyekt.csproj", "{2106D3C3-9F96-4B13-97CE-F033057EA123}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2106D3C3-9F96-4B13-97CE-F033057EA123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2106D3C3-9F96-4B13-97CE-F033057EA123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2106D3C3-9F96-4B13-97CE-F033057EA123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2106D3C3-9F96-4B13-97CE-F033057EA123}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB93A237-46C1-4E39-B34B-99E66EFF6422}
+	EndGlobalSection
+EndGlobal

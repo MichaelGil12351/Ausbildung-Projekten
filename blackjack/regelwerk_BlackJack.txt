@@ -1,0 +1,34 @@
+
+Regelwerk:
+- 2-4 Spieler (mehr sind auch moeglich) + 1 Dealer
+- Jeder bekommt 2 Karten
+- Es gibt einen "Dealer", gegen welchen man spielt
+- Der Dealer bekommt ebenfalls 2 Karten, wovon allerdings nur eine aufgedeckt ist
+- Der Dealer zieht zuletzt so lange, bis er einen Kartenwert von mindestens 17 hat. 
+Sobald er mehr als 17 hat, darf er keine weitere Karte ziehen.
+- Ziel ist es, so nah wie moeglich an einen Kartenwert von 21 zu kommen & 
+den Dealer zu uebertreffen
+- Ueberkauft sich der Dealer, so gewinnen alle Spieler, die sich nicht ueberkauft haben.
+- Bei einem "normalen" Gewinn (Kein Sonderfall) wird man im 1:1 Verhaeltnis ausgezahlt.
+- Hat der Dealer den selben Kartenwert wie der Spieler, so ist es unentschieden und man bekommt
+ lediglich seinen Einsatz zurueck (kein Gewinn)
+Bei 21 Punkten wird wie folgt unterschieden: Blackjack > Triple Seven  > 21 mit anderen Karten
+- Jeder Spieler darf entweder eine Karte ziehen (hit) oder seine Karten beibehalten (stay).
+Hat der Dealer ein Ass, so darf man sich "versichern" (siehe unten). Ausserdem darf man bevor
+ man legt seinen Einsatz verdoppelt (double down)
+- Hat ein Spieler zwei Karten mit dem selben Wert (1, 1; 6, 6 etc.) so darf er seine
+ Hand teilen (splitten) und getrennt weiterspielen
+Dabei wird fuer die "neue Hand" ein Einsatz in der Hoehe seiner bestehenden Hand gesetzt. 
+Ausserdem wird fuer jede Hand jeweils eine Karte automatisch gezogen.
+- Ein Ass wird entweder mit 1 oder 11 gewertet, je nachdem wie es dem Spieler besser passt.
+- Erzielt man mit seiner Hand mehr als 21 Punkte, so hat man sich ueberkauft und verliert in 
+jedem Fall.
+- Sonderfaelle:
+Erzielt ein Spieler die 21 Punkte mit drei "7", so hat er eine "Triple Seven" und wird 
+im 3:2 Verhaeltnis ausgezahlt. Es wird hoeher gewertet als jede andere 21.
+Ein Ass und eine 10er Karte (10, Bube, Koenig, Dame) ist ein "Blackjack" und wird 
+im 3:2 Verhaeltnis ausgezahlt.
+Versichert sich ein Spieler, so wird eine Nebenwette in  Höhe von 50% seines Einsatzes
+ gesetzt. Hat der Dealer ein Blackjack, so erhält er die Versicherung im 2:1 Verhältnis zurück. 
+Hat der Dealer keinen Blackjack, so wird ihm die Nebenwette gutgeschrieben.
+

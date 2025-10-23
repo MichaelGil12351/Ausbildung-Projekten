@@ -1,0 +1,82 @@
+Quartett
+32 Karten 
+Es sollen Mehrspieler-Quartettvarianten entwickelt werden, bei denen das Deck jedes Mal mit zufälligen Werten neu generiert werden kann.
+Dabei soll es am Ende möglich sein, zwischen mindestens zwei verschiedenen Quartettarten zu wählen.
+
+Zum Beispiel Autoquartett (Hubraum, Leistung, Länge, Gewicht, etc.) oder Döner-Quartett (Preis, Öffnungszeiten, Fleischsorten, etc.).
+
+Als Quelle für zufällige Strings dürfen selbst definierte String[] benutzt werden, die Werte liefern.
+
+Z.B. {“Volkswagen“, “Audi“, “Porsche“, ….}
+
+Das Regelwerk kann online nachgeschaut werden.
+
+Primär soll hier das Konzept von Interfaces vermittelt/vertieft werden. Lege also den Fokus auf die Verwendung von Interfaces, wo es möglich ist.
+
+Im ersten Schritt sollte darüber nachgedacht werden, welches Spielablauf-Framework benötigt wird, wenn zwischen den Quartettvarianten gewählt
+werden kann und die Decks per Zufall generiert werden sollen. Dazu gehören die üblichen Dokumentationen wie PAP, Klassendiagramm etc.
+
+Bevor das Ganze nicht "abgenommen" worden ist, wird nicht programmiert!
+
+Im nächsten Schritt soll das Framework um zwei verschiedene Varianten erweitert werden. Auch hier werden wieder die üblichen
+Dokumentationen angefertigt und nicht programmiert, bevor das Ganze nicht "abgenommen" wurde!
+
+ACHTUNG
+
+Das Ganze soll diesmal in einer ausführbaren C#-Konsolenanwendung ausgeführt werden. Denke in deiner Planung daran, 
+dass die Spiellogik von der GUI getrennt bleibt. Rein theoretisch sollte man am Ende die Konsole durch eine richtige GUI ersetzen können,
+ohne den gesamten Code umschreiben zu müssen.
+
+
+https://praxistipps.focus.de/wie-spielt-man-quartett-die-regeln-einfach-erklaert_96482 Quelle Regeln
+
+Quartett - Die Regeln 
+
+1)Die Regeln sind recht einfach, daher ist das Spiel schon für Kinder gut geeignet.
+2)Es gibt viele verschiedene spezielle Karten, so z. B. mit Tiermotiven, Autos oder mit bekannten Cartoonhelden. 
+Sie können jedoch auch ein ganz normales Skatblatt verwenden. Ein Quartett besteht aus einem Set von vier zusammenhängenden, passenden Karten.
+3)Quartett wird meistens zu dritt gespielt.
+4)Im Spiel gilt es, möglichst viele Quartette zu sammeln. Wer am Ende die meisten Quartette vorlegt, hat gewonnen.
+5)Das Spiel endet, wenn jeder Spieler keine Karten mehr hat und alle Quartette abgelegt sind. Es wird gezählt, wer die meisten
+Quartette gesammelt hat. Dieser Spieler hat gewonnen. 
+
+Beginn des Spiels und Spielverlauf
+
+ 1)Mischen Sie die Karten und teilen Sie die Karten im Uhrzeigersinn an jeden Mitspieler aus. Der Kartenstapel wird komplett verteilt.
+ 2)Der Spieler, der links neben Ihnen (dem Kartengeber) sitzt, beginnt. Dieser fragt einen anderen Spieler nach einer Karte, die ihm zu einem Quartett
+fehlt. Sie dürfen nur nach einer Karte fragen, wenn Sie von dem betreffenden Quartett schon mindestens eine Karte in der Hand halten.
+ 3)Der gefragte Spieler muss dem Frager die Karte abgeben, wenn er diese auf der Hand hat. Der Frager ist solange weiter am Zug, bis ein Spieler die 
+gewünschte Karte nicht hat. Dieser Spieler übernimmt dann das Fragen.
+ 4)Sobald ein Spieler ein volles Quartett auf der Hand hat, legt er es offen auf den Tisch. Wer keine Karten mehr auf der Hand hat, wartet bis 
+zum Ende des Spiels ab.  
+
+REGELWERK QUARTETT KLASSISCHE VARIANTE
+2-4 Spieler
+32 Karten
+Karten werden gleichmäßig ausgeteilt (es können Karten übrig bleiben)
+Spieler fragt den nächsten Spieler in der Runde nach einer Karte (A1-H4)
+Hat der gefragte Spieler die Karte, muss er die Karte abgeben
+Der fragende Spieler ist weiterhin an der Reihe bis die gefragt Karte nicht vorhanden ist
+Falls Spieler Quartett hat (zB B1-B4), werden diese aufdeckt und weggelegt
+Wenn Spieler keine Karten mehr hat, ist der nächste Spieler an der Reihe
+Es wird solange gespielt bis alle Karten gelegt wurden bzw. die Restanzahl an Karten kleiner 4 ist (bei 3 Spielern)
+Gewinner ist derjenige mit den meisten Quartetten 
+
+REGELWERK QUARTETT TRUMPF VARIANTE
+2-4 Spieler
+32 Karten
+Karten mischen und austeilen (es könnten Karten übrig bleiben) 
+Spieler sieht nur seine oberste Karte auf der Hand
+Spieler spricht den nächsten Spieler in Runde an
+sagt Wert seiner Wahl an
+Ansgesprochener Spieler muss diesen Wert übertrumpfen
+je nach Fall kann auch der niedrigere Wert gewinnen
+Gewinner darf bekommt Karten des Gegners
+beide Karten kommen hinten ans Ende der Spielerhand
+Bei Gleichstand werden die Karten in die Mitte gelegt
+der erste Spieler der "Sticht" sagt, darf den nächsten Wert ansagen
+Gewinner bekommt zusätzlich die Karten aus der Mitte
+Falls ein Spieler keine Karten mehr hält, verliert dieser
+Es wird solange gespielt bis ein Spieler alle Karten hält
+
+5:02

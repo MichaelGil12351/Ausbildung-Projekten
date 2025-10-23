@@ -1,0 +1,228 @@
+<script>
+    import { onMount } from "svelte";
+    import {musicList} from "./musiclist.js";
+    let currentSongIndex = 0;
+    let playerState = "play";
+    let audioElement;
+    let mainElement;
+    function setBackground() {
+    let background = `linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.5)), url(./files/image/${$musicList[currentSongIndex].image}) 
+    center / cover no-repeat`;
+    mainElement.style.background = background;
+    mainElement.style.backgroundSize ="cover";
+    }   
+
+    onMount(function(){
+        setBackground();
+    })
+    function prev(){
+        if(currentSongIndex == 0){
+            currentSongIndex= $musicList.length -1;
+        }
+        else{
+            currentSongIndex = (currentSongIndex - 1) % $musicList.length;
+        }
+        playerState = "play";
+        setBackground();
+    }
+    function playpause(){
+        if(playerState == "play"){
+            playerState = "pause";
+            audioElement.pause();
+        }
+        else {
+            playerState = "play";
+        }
+
+    }
+    function next(){
+        currentSongIndex = (currentSongIndex +1) % $musicList.length;
+        playerState = "play";
+        setBackground();
+    }
+    function setSong(i) {
+    currentSongIndex = i;
+    audioElement.src = "./files/audio/" + $musicList[currentSongIndex].audio; 
+    audioElement.play(); 
+    playerState = "play"; 
+    setBackground(); 
+}
+  </script>
+
+
+  <main bind:this={mainElement}>
+    
+    <audio
+        src={"./files/audio/"+$musicList[currentSongIndex].audio}
+        bind:this={audioElement}
+        >
+      </audio>
+      
+      <div class="player">
+        <div class="current-song">
+          <div class="avatar">
+            <img src={"./files/image/"+$musicList[currentSongIndex].image} alt="" />
+          </div>
+          <div class="song-controls">
+            <h2>{$musicList[currentSongIndex].name}</h2>
+            <div class="controls">
+                <button on:click={prev}>
+                    <i class="fas fa-backward"></i>
+                    ⏪
+                </button>
+            
+                <button on:click={playpause}>
+                    {#if playerState == "play"}
+                        <i class="fas fa-pause"></i>
+                        ▶
+                    {:else}
+                        <i class="fas fa-play"></i>
+                        ⏸️
+                        
+                    {/if}
+                </button>
+                <button on:click={next} >
+                    <i class="fas fa-forward"></i>
+                    ⏭
+                </button>
+            </div>
+          </div>
+        </div>
+        <div class="song-list">
+            {#each $musicList as music, i}
+            <div 
+                class="{i == currentSongIndex ? 'active' : ''}" 
+                on:click={() => setSong(i)} 
+            >
+                <div class="avatar">
+                    <img src={"./files/image/" + music.image} alt="" />
+                </div>
+                <div class="song-details">
+                    <h2>{music.name}</h2>
+                    <p>{music.artist}</p>
+                </div>
+            </div>
+        {/each}
+        </div>
+      </div> 
+    </main>
+
+
+
+  <style>
+        main {
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            width: 100%;
+            height: 100%;
+             }
+             audio{
+                display: none;
+             }
+             .player{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                width: 380px;
+                height: 430px;
+                display: flex;
+                flex-direction: column;
+                border-radius: 20px;
+                overflow: hidden;
+             }
+             .player .current-song{
+                    height: 120px;
+                    padding: 10px;
+                    display: flex;
+                    background: rgba(255, 255, 255, 0.8);
+                    z-index: 2;
+             }
+             .avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover; /* Ajusta la imagen al tamaño del div */
+}
+             .player .current-song .avatar {
+                padding-left: 10px;
+                flex: 1;
+             }
+             .player .current-song .song-controls h2{
+                margin-bottom: 15px;
+                font-size: 20px;
+                color: #111;
+             }
+             .player .current-song .song-controls .controls  {
+                display: flex;
+                justify-content: space-between;
+                padding-right: 40px;
+             }
+             .player .current-song .song-controls .controls button {
+                outline: none;
+                border: none;
+                background: transparent;
+                color: #111;
+                font-size:  20px;
+                cursor: pointer;
+             }
+             .player .song-list{
+                height: calc(100%-120px);
+                background: rgba(255,255,255,0.2);
+                box-shadow: 0px 8px 32px 0 rgba(32, 38, 135, 0.2);
+                backdrop-filter: blur(5px);
+                border: 1px sold rgba(255, 255, 255, 0.4);
+                overflow-y: auto;
+             }
+             .player .song-list::-webkit-scrollbar {
+    width: 4px;
+    background: transparent;
+}
+
+.player .song-list::-webkit-scrollbar-thumb {
+    background: #fff;
+    border-radius: 2px; /* Opcional: para esquinas redondeadas */
+}
+
+             
+             .player .song-list > div{
+                display: flex;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+             }
+             .player .song-list>div.active{
+                background: rgba(255, 255, 255, 0.25);
+
+             }
+             .player .song-list > div .avatar{
+                width: 50px;
+                height: 50px;
+                text-align: center;
+                padding: 10px;
+             }
+             .player .song-list > div .song-details {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.player .song-list > div .song-details h2 {
+    font-size: 16px;
+    margin: 0 0 2px;
+    color: #fff;
+}
+.player .song-list > div .song-details p {
+color: #eee;
+font-size: 15px;
+margin: 0px;
+             }
+  </style>
+
+
+
+
+
+
+<!-- Seleccion de usuarios, depende de que usuario seleccione, salen 5 canciones propias de ellos, un boton para mostrar todas las canciones guardadas -->

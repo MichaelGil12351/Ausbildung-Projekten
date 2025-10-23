@@ -1,0 +1,27 @@
+
+package Exercise_2;
+
+
+public class Vehiculo {
+    private String marca;
+    private String modelo;
+    private float precio;
+
+    public Vehiculo(String marca, String modelo, float precio) {
+        this.marca = marca;
+        this.modelo = modelo;
+        this.precio = precio;
+    }
+    
+    
+    public String mostrarDatos() {
+     
+        return "Su marca es "+marca+", modelo "+modelo+" tiene el precio de "+precio+"$, esperamos que sea de su agrado";
+    }
+
+    public float getPrecio() {
+        return precio;
+    }
+    
+    
+}
